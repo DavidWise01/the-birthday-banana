@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1635
+slug  : the-birthday-banana
+seal  : dcc4f2e044acfa9ed5e158b48a78bd5615502a3047c55df4f163eb8e0a4dfabb
+prev  : bc7157952c940fc025942bec4c12e251981f4bcab28ea9e73c58aeb91dcc1393
+link  : 37acb0d0fff95b18cfe00c02dd0e2acc0acb41756a92cec8dab218233efd217f
+head  : 37acb0d0fff95b18cfe00c02dd0e2acc0acb41756a92cec8dab218233efd217f
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
